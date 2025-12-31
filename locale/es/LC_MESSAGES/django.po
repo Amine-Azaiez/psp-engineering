@@ -1,0 +1,181 @@
+# Spanish translations for PSP Engineering
+# Copyright (C) 2025
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PSP Engineering\n"
+"POT-Creation-Date: 2025-12-30 19:06+0000\n"
+"PO-Revision-Date: 2025-12-30 20:30+0000\n"
+"Last-Translator: PSP Engineering\n"
+"Language-Team: Spanish\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: apps/contact/templates/contact/contact.html:13
+msgid "Let’s Discuss Your Project"
+msgstr "Hablemos de su proyecto"
+
+#: apps/contact/templates/contact/contact.html:15
+msgid "Share your requirements and receive a clear, structured engineering proposal."
+msgstr "Comparta sus necesidades y reciba una propuesta de ingeniería clara y estructurada."
+
+#: apps/contact/templates/contact/contact.html:31
+msgid "Name *"
+msgstr "Nombre *"
+
+#: apps/contact/templates/contact/contact.html:53
+msgid "Message *"
+msgstr "Mensaje *"
+
+#: apps/contact/templates/contact/contact.html:65
+msgid "Send Message"
+msgstr "Enviar mensaje"
+
+#: apps/core/templates/core/home.html:24
+msgid "Mechanical CAD & SolidWorks Engineering Services"
+msgstr "Servicios de ingeniería mecánica CAD y SolidWorks"
+
+#: apps/core/templates/core/home.html:27
+msgid "Precision mechanical design, CAD modeling, and manufacturing-ready solutions for companies worldwide.\""
+msgstr "Diseño mecánico de precisión, modelado CAD y soluciones listas para fabricación para empresas de todo el mundo."
+
+#: apps/core/templates/core/home.html:32
+msgid "PSP Engineering delivers manufacturing-ready CAD solutions for industrial companies, startups, and engineering teams."
+msgstr "PSP Engineering ofrece soluciones CAD listas para fabricación para empresas industriales, startups y equipos de ingeniería."
+
+#: apps/core/templates/core/home.html:39 apps/core/templates/core/home.html:147
+msgid "Request a Quote"
+msgstr "Solicitar presupuesto"
+
+#: apps/core/templates/core/home.html:43
+msgid "Our Services"
+msgstr "Nuestros servicios"
+
+#: apps/core/templates/core/home.html:55
+msgid "What We Do"
+msgstr "Qué hacemos"
+
+#: apps/core/templates/core/home.html:71
+msgid "3D Design & Assemblies"
+msgstr "Diseño 3D y ensamblajes"
+
+#: apps/core/templates/core/home.html:72
+msgid "Parametric SolidWorks models optimized for production."
+msgstr "Modelos paramétricos de SolidWorks optimizados para producción."
+
+#: apps/core/templates/core/home.html:89
+#: apps/services/templates/services/services.html:57
+msgid "Manufacturing Drawings"
+msgstr "Planos de fabricación"
+
+#: apps/core/templates/core/home.html:90
+msgid "Clear, standards-compliant technical documentation."
+msgstr "Documentación técnica clara y conforme a las normas."
+
+#: apps/core/templates/core/home.html:107
+#: apps/services/templates/services/services.html:99
+msgid "Reverse Engineering"
+msgstr "Ingeniería inversa"
+
+#: apps/core/templates/core/home.html:108
+msgid "Accurate CAD from physical parts or legacy drawings."
+msgstr "Modelos CAD precisos a partir de piezas físicas o planos existentes."
+
+#: apps/core/templates/core/home.html:122
+msgid "Why PSP Engineering"
+msgstr "Por qué PSP Engineering"
+
+#: apps/core/templates/core/home.html:125
+msgid "Manufacturing-first design mindset"
+msgstr "Enfoque de diseño orientado a la fabricación"
+
+#: apps/core/templates/core/home.html:126
+msgid "Clear communication and fast turnaround"
+msgstr "Comunicación clara y tiempos de entrega rápidos"
+
+#: apps/core/templates/core/home.html:127
+msgid "Clean, structured, reusable CAD models"
+msgstr "Modelos CAD limpios, estructurados y reutilizables"
+
+#: apps/core/templates/core/home.html:128
+msgid "Cost-effective professional engineering services"
+msgstr "Servicios de ingeniería profesionales y rentables"
+
+#: apps/core/templates/core/home.html:138
+msgid "Start Your Engineering Project"
+msgstr "Inicie su proyecto de ingeniería"
+
+#: apps/core/templates/core/home.html:141
+msgid "Share your requirements and receive a clear, structured engineering proposal tailored to your needs."
+msgstr "Comparta sus necesidades y reciba una propuesta de ingeniería clara y estructurada, adaptada a su proyecto."
+
+#: apps/core/templates/core/home.html:151
+msgid "View Our Services"
+msgstr "Ver nuestros servicios"
+
+#: apps/services/templates/services/services.html:12
+msgid "Our Engineering Services"
+msgstr "Nuestros servicios de ingeniería"
+
+#: apps/services/templates/services/services.html:14
+msgid "PSP Engineering provides professional mechanical CAD and SolidWorks services for manufacturers, startups, and engineering teams worldwide."
+msgstr "PSP Engineering ofrece servicios profesionales de CAD mecánico y SolidWorks para fabricantes, startups y equipos de ingeniería en todo el mundo."
+
+#: apps/services/templates/services/services.html:36
+msgid "SolidWorks 3D Design"
+msgstr "Diseño 3D en SolidWorks"
+
+#: apps/services/templates/services/services.html:38
+msgid "Parametric part and assembly modeling optimized for manufacturing and future revisions."
+msgstr "Modelado paramétrico de piezas y ensamblajes optimizado para fabricación y futuras revisiones."
+
+#: apps/services/templates/services/services.html:59
+msgid "Clear, supplier-ready technical drawings following ISO / ASME standards."
+msgstr "Planos técnicos claros y listos para proveedores, conforme a las normas ISO / ASME."
+
+#: apps/services/templates/services/services.html:78
+msgid "Sheet Metal & Weldments"
+msgstr "Chapa metálica y estructuras soldadas"
+
+#: apps/services/templates/services/services.html:80
+msgid "Designs optimized for laser cutting, bending, welding, and fabrication processes."
+msgstr "Diseños optimizados para corte láser, plegado, soldadura y procesos de fabricación."
+
+#: apps/services/templates/services/services.html:101
+msgid "Accurate CAD models created from physical parts, measurements, or legacy drawings."
+msgstr "Modelos CAD precisos creados a partir de piezas físicas, mediciones o planos existentes."
+
+#: apps/services/templates/services/services.html:120
+msgid "Product Development Support"
+msgstr "Soporte para desarrollo de producto"
+
+#: apps/services/templates/services/services.html:122
+msgid "Mechanical design support from concept to production-ready CAD."
+msgstr "Soporte en diseño mecánico desde el concepto hasta CAD listo para producción."
+
+#: apps/services/templates/services/services.html:136
+msgid "Need Engineering Support?"
+msgstr "¿Necesita soporte en ingeniería?"
+
+#: apps/services/templates/services/services.html:139
+msgid "Whether you need CAD modeling, drawings, or full product development support, we’re ready to help."
+msgstr "Ya sea que necesite modelado CAD, planos técnicos o soporte completo en desarrollo de producto, estamos listos para ayudarle."
+
+#: apps/services/templates/services/services.html:145
+msgid "Start Your Project"
+msgstr "Iniciar su proyecto"
+
+#: templates/base.html:61
+msgid "Home"
+msgstr "Inicio"
+
+#: templates/base.html:66
+msgid "Services"
+msgstr "Servicios"
+
+#: templates/base.html:71
+msgid "Contact"
+msgstr "Contacto"

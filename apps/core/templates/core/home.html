@@ -1,0 +1,166 @@
+{% extends "base.html" %}
+{% load static %}
+{% load i18n %}
+
+{% block title %}
+Mechanical CAD & SolidWorks Engineering Services | PSP Engineering
+{% endblock %}
+
+{% block meta_description %}
+Precision mechanical CAD, SolidWorks design, and manufacturing-ready engineering services for industrial companies worldwide.
+{% endblock %}
+
+{% block content %}
+
+
+<!-- ===== HERO SECTION ===== -->
+<section class="home-hero">
+
+  <!-- Full-width background image -->
+  <div class="home-hero-bg">
+    <img
+      src="{% static 'images/home-hero.png' %}"
+      alt="Mechanical CAD and SolidWorks engineering"
+    >
+  </div>
+
+  <!-- Hero content -->
+  <div class="container home-hero-content">
+    <h1> {% trans "Mechanical CAD & SolidWorks Engineering Services" %}</h1>
+    
+
+
+    <p class="hero-subtitle">
+       {% blocktrans trimmed %} Precision mechanical design, CAD modeling, and manufacturing-ready solutions
+      for companies worldwide." {% endblocktrans %}
+    </p>
+
+    <p>
+       {% blocktrans trimmed %} PSP Engineering delivers manufacturing-ready CAD solutions
+      for industrial companies, startups, and engineering teams. {% endblocktrans %}
+    </p>
+
+    <!-- CTA BUTTONS -->
+    <div class="hero-cta">
+      <a href="{% url 'contact:contact' %}" class="btn btn-primary">
+         {% blocktrans trimmed %}Request a Quote {% endblocktrans %}
+      </a>
+
+      <a href="{% url 'services:services' %}" class="btn btn-secondary">
+         {% blocktrans trimmed %} Our Services {% endblocktrans %}
+      </a>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ===== WHAT WE DO ===== -->
+
+<section class="home-services">
+  <div class="container">
+    <h2> {% blocktrans trimmed %}What We Do {% endblocktrans %}</h2>
+
+    <div class="home-services-grid">
+
+      <!-- Card 1 -->
+      <div class="home-service-card">
+
+        <div class="service-card-image">
+          <img
+            src="{% static 'images/services/3d-design.png' %}"
+            alt="3D CAD design and mechanical assemblies"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="service-card-body">
+          <h3> {% blocktrans trimmed %} 3D Design & Assemblies {% endblocktrans %}</h3>
+          <p>  {% blocktrans trimmed %}Parametric SolidWorks models optimized for production. {% endblocktrans %}</p>
+        </div>
+
+      </div>
+
+      <!-- Card 2 -->
+      <div class="home-service-card">
+
+        <div class="service-card-image">
+          <img
+            src="{% static 'images/services/manufacturing-drawings.png' %}"
+            alt="Manufacturing drawings and technical documentation"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="service-card-body">
+          <h3> {% blocktrans trimmed %}Manufacturing Drawings {% endblocktrans %}</h3>
+          <p> {% blocktrans trimmed %}Clear, standards-compliant technical documentation. {% endblocktrans %}</p>
+        </div>
+
+      </div>
+
+      <!-- Card 3 -->
+      <div class="home-service-card">
+
+        <div class="service-card-image">
+          <img
+            src="{% static 'images/services/reverse-engineering.png' %}"
+            alt="Reverse engineering from physical parts"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="service-card-body">
+          <h3> {% blocktrans trimmed %}Reverse Engineering {% endblocktrans %}</h3>
+          <p> {% blocktrans trimmed %}Accurate CAD from physical parts or legacy drawings. {% endblocktrans %}</p>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ===== WHY US ===== -->
+<section class="home-why">
+  <div class="container">
+    <h2> {% blocktrans trimmed %}Why PSP Engineering {% endblocktrans %}</h2>
+    <ul class="home-why-list">
+      
+      <li>{% blocktrans trimmed %}Manufacturing-first design mindset {% endblocktrans %}</li>
+      <li>{% blocktrans trimmed %}Clear communication and fast turnaround {% endblocktrans %}</li>
+      <li>{% blocktrans trimmed %}Clean, structured, reusable CAD models {% endblocktrans %}</li>
+      <li>{% blocktrans trimmed %}Cost-effective professional engineering services {% endblocktrans %}</li>
+       
+    </ul>
+  </div>
+</section>
+
+<!-- ===== HOME CTA ===== -->
+<section class="home-cta">
+  <div class="container home-cta-inner">
+
+    <h2> {% blocktrans trimmed %}Start Your Engineering Project {% endblocktrans %}</h2>
+
+    <p>
+       {% blocktrans trimmed %}Share your requirements and receive a clear, structured
+      engineering proposal tailored to your needs. {% endblocktrans %}
+    </p>
+
+    <div class="cta-actions">
+      <a href="{% url 'contact:contact' %}" class="btn btn-primary">
+         {% blocktrans trimmed %}Request a Quote {% endblocktrans %}
+      </a>
+
+      <a href="{% url 'services:services' %}" class="btn btn-secondary">
+         {% blocktrans trimmed %}View Our Services {% endblocktrans %}
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+{% endblock %}

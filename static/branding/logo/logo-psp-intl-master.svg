@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 760 200"
+  width="760"
+  height="200"
+>
+
+  <!-- =========================
+       PSP-INTL MASTER LOGO
+       3D isometric cubes + micro-depth text
+       ========================= -->
+
+  <!-- COLOR PALETTE -->
+  <!-- Blue main: #1F4E79 -->
+  <!-- Blue light: #2F6FA5 -->
+  <!-- Blue dark: #163A5A -->
+  <!-- Grey main: #8A8D8F -->
+  <!-- Grey light: #B0B3B6 -->
+  <!-- Grey dark: #6F7376 -->
+  <!-- Text dark: #2B2B2B -->
+
+  <!-- ===== 3D CUBE 1 (CORE) ===== -->
+  <!-- Front -->
+  <polygon points="60,100 100,120 100,160 60,140" fill="#1F4E79"/>
+  <!-- Top -->
+  <polygon points="60,100 100,80 140,100 100,120" fill="#2F6FA5"/>
+  <!-- Side -->
+  <polygon points="100,120 140,100 140,140 100,160" fill="#163A5A"/>
+
+  <!-- ===== 3D CUBE 2 (EXTENSION) ===== -->
+  <!-- Front -->
+  <polygon points="105,75 145,95 145,135 105,115" fill="#1F4E79"/>
+  <!-- Top -->
+  <polygon points="105,75 145,55 185,75 145,95" fill="#2F6FA5"/>
+  <!-- Side -->
+  <polygon points="145,95 185,75 185,115 145,135" fill="#163A5A"/>
+
+  <!-- ===== 3D CUBE 3 (EXTENSION) ===== -->
+  <!-- Front -->
+  <polygon points="105,125 145,145 145,185 105,165" fill="#8A8D8F"/>
+  <!-- Top -->
+  <polygon points="105,125 145,105 185,125 145,145" fill="#B0B3B6"/>
+  <!-- Side -->
+  <polygon points="145,145 185,125 185,165 145,185" fill="#6F7376"/>
+
+  <!-- ===== TEXT SHADOW (micro-depth) ===== -->
+  <text
+    x="230"
+    y="115"
+    font-family="Inter, Source Sans 3, Arial, sans-serif"
+    font-size="44"
+    font-weight="700"
+    fill="#1A3F63"
+  >
+    PSP-INTL
+  </text>
+
+  <!-- ===== MAIN TEXT ===== -->
+  <text
+    x="228"
+    y="113"
+    font-family="Inter, Source Sans 3, Arial, sans-serif"
+    font-size="44"
+    font-weight="700"
+    fill="#2B2B2B"
+  >
+    PSP-INTL
+  </text>
+
+  <!-- ===== TAGLINE ===== -->
+  <text
+    x="230"
+    y="146"
+    font-family="Inter, Source Sans 3, Arial, sans-serif"
+    font-size="14"
+    font-weight="400"
+    letter-spacing="0.9"
+    fill="#8A8D8F"
+  >
+    PROFESSIONAL SERVICES PARTNER
+  </text>
+
+</svg>
+

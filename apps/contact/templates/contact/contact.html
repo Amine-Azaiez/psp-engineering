@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+
+{% load i18n %}
+
+
+{% block title %}Contact PSP Engineering | Mechanical CAD & SolidWorks Experts{% endblock %}
+
+
+{% block meta_description %}
+Contact PSP Engineering to discuss your mechanical CAD, SolidWorks design, or product development project.
+{% endblock %}
+
+
+{% block content %}
+
+<!-- ===== CONTACT HERO ===== -->
+<section class="contact-hero">
+  <div class="container contact-hero-inner">
+    <h1> {% blocktrans trimmed %}Let’s Discuss Your Project {% endblocktrans %}</h1>
+    <p>
+       {% blocktrans trimmed %}Share your requirements and receive a clear,
+      structured engineering proposal. {% endblocktrans %}
+    </p>
+  </div>
+</section>
+
+<!-- ===== CONTACT FORM ===== -->
+<section class="contact-section">
+  <div class="container">
+
+    <div class="contact-card">
+
+      <form method="post" class="contact-form">
+        {% csrf_token %}
+
+        <div class="form-group">
+          <label for="name"> {% blocktrans trimmed %}Name * {% endblocktrans %}</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Your full name"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email *</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="message"> {% blocktrans trimmed %}Message * {% endblocktrans %}</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="6"
+            placeholder="Describe your project, requirements, timeline..."
+            required
+          ></textarea>
+        </div>
+
+        <div class="contact-actions">
+          <button type="submit" class="btn btn-primary">
+             {% blocktrans trimmed %}Send Message {% endblocktrans %}
+          </button>
+        </div>
+
+      </form>
+
+    </div>
+
+  </div>
+</section>
+
+{% endblock %}
+
+

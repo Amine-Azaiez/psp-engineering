@@ -1,0 +1,159 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% load i18n %}
+
+
+{% block title %}Mechanical CAD & SolidWorks Services | PSP Engineering{% endblock %}
+
+
+{% block meta_description %}
+Professional mechanical CAD and SolidWorks services including 3D design, manufacturing drawings, sheet metal, weldments, and reverse engineering.
+{% endblock %}
+
+
+{% block content %}
+<section class="services-hero">
+  <div class="container">
+    <h1> {% blocktrans trimmed %}Our Engineering Services{% endblocktrans %}</h1>
+    <p>
+       {% blocktrans trimmed %}PSP Engineering provides professional mechanical CAD and
+      SolidWorks services for manufacturers, startups, and
+      engineering teams worldwide.{% endblocktrans %}
+    </p>
+  </div>
+</section>
+
+<section class="services-list">
+  <div class="container services-grid">
+
+    <!-- SolidWorks 3D Design -->
+    <div class="service-card">
+
+      <div class="service-card-image">
+        <img
+          src="{% static 'images/services/solidworks-3d-design.png' %}"
+          alt="SolidWorks 3D part and assembly design"
+          loading="lazy"
+        >
+      </div>
+
+      <div class="service-card-body">
+        <h3> {% blocktrans trimmed %}SolidWorks 3D Design {% endblocktrans %}</h3>
+        <p>
+           {% blocktrans trimmed %}Parametric part and assembly modeling optimized for
+          manufacturing and future revisions. {% endblocktrans %}
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Manufacturing Drawings -->
+    <div class="service-card">
+
+      <div class="service-card-image">
+        <img
+          src="{% static 'images/services/manufacturing-drawings.png' %}"
+          alt="Manufacturing drawings and technical documentation"
+          loading="lazy"
+        >
+      </div>
+
+      <div class="service-card-body">
+        <h3> {% blocktrans trimmed %}Manufacturing Drawings {% endblocktrans %}</h3>
+        <p>
+           {% blocktrans trimmed %}Clear, supplier-ready technical drawings following
+          ISO / ASME standards. {% endblocktrans %}
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Sheet Metal & Weldments -->
+    <div class="service-card">
+
+      <div class="service-card-image">
+        <img
+          src="{% static 'images/services/sheet-metal-weldments.png' %}"
+          alt="Sheet metal and welded structure design"
+          loading="lazy"
+        >
+      </div>
+
+      <div class="service-card-body">
+        <h3> {% blocktrans trimmed %}Sheet Metal & Weldments {% endblocktrans %}</h3>
+        <p>
+           {% blocktrans trimmed %}Designs optimized for laser cutting, bending, welding,
+          and fabrication processes. {% endblocktrans %}
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Reverse Engineering -->
+    <div class="service-card">
+
+      <div class="service-card-image">
+        <img
+          src="{% static 'images/services/reverse-engineering.png' %}"
+          alt="Reverse engineering from physical parts"
+          loading="lazy"
+        >
+      </div>
+
+      <div class="service-card-body">
+        <h3> {% blocktrans trimmed %}Reverse Engineering {% endblocktrans %}</h3>
+        <p>
+           {% blocktrans trimmed %}Accurate CAD models created from physical parts,
+          measurements, or legacy drawings. {% endblocktrans %}
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Product Development Support -->
+    <div class="service-card">
+
+      <div class="service-card-image">
+        <img
+          src="{% static 'images/services/product-development.png' %}"
+          alt="Mechanical product development support"
+          loading="lazy"
+        >
+      </div>
+
+      <div class="service-card-body">
+        <h3> {% blocktrans trimmed %}Product Development Support {% endblocktrans %}</h3>
+        <p>
+           {% blocktrans trimmed %}Mechanical design support from concept to
+          production-ready CAD. {% endblocktrans %}
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== SERVICES CTA ===== -->
+<section class="services-cta">
+  <div class="container services-cta-inner">
+
+    <h2> {% blocktrans trimmed %}Need Engineering Support? {% endblocktrans %}</h2>
+
+    <p>
+       {% blocktrans trimmed %}Whether you need CAD modeling, drawings, or full product
+      development support, we’re ready to help. {% endblocktrans %}
+    </p>
+
+    <div class="cta-actions">
+      <a href="{% url 'contact:contact' %}" class="btn btn-primary">
+         {% blocktrans trimmed %}Start Your Project {% endblocktrans %}
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+{% endblock %}
